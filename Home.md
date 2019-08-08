@@ -1,5 +1,7 @@
 Welcome to the CyrillicHelper wiki!
 
+Latest version:  [Download Exe and binaries for CH v1.0](https://github.com/pawciut/CyrillicHelper/blob/master/Releases/CH%20v1.0%20Release.zip)
+
 # Requirements
 - Chrome Browser (to open google translate site for textToSpeech)
 - .NET framework 4.7.1
