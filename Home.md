@@ -9,6 +9,7 @@ Latest version:  [Download Exe and binaries for CH v1.0](https://github.com/pawc
 # How to use
 
 Main screen looks like this, main features of app for now can be found under menu item View->Lookup Window
+
 ![](https://github.com/pawciut/CyrillicHelper/blob/master/Wiki/screen001.png)
 
 ### Lookup window features
@@ -32,4 +33,5 @@ Main screen looks like this, main features of app for now can be found under men
 ![](https://github.com/pawciut/CyrillicHelper/blob/master/Wiki/screen003.png)
 
 Contains useful common translations
+
 "To Handwriting" button copies Russian text from dictionary to LookupForm as new Entry, that can be modified or opened in google translate or previewed in Handwriting preview (on the bottom panel of lookup window entry)
